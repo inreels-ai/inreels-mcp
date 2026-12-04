@@ -6,6 +6,10 @@
 ask for an ad. You get back a finished MP4 — UGC video, product demo, faceless
 short, static creative or voiceover.
 
+Listed on [Glama](https://glama.ai/mcp/connectors/ai.inreels/in-reels) ·
+[mcpservers.org](https://mcpservers.org/search?query=inreels) ·
+[MCP Market](https://mcpmarket.com/search?q=inreels)
+
 ```bash
 claude mcp add --transport http --scope user inreels https://www.inreels.ai/api/mcp
 ```
@@ -128,7 +132,7 @@ full parameter surface, for an agent that wants to drive the models itself.
 | Discovery | `list_models` · `list_voices` · `list_styles` · `list_actors` |
 | Runs and account | `get_run_status` · `list_runs` · `get_account` |
 
-18 tools, 39 models behind them — 8 image, 28 video, plus speech and sound.
+21 tools on the hosted server (the table shows the main ones), 39 models behind them — 8 image, 28 video, plus speech and sound.
 FLUX, Nano Banana, GPT Image, Seedance, Kling, MiniMax, Veo, Gemini Omni, Wan,
 HeyGen, ElevenLabs.
 
@@ -180,6 +184,7 @@ driving it.
 **Links** — [Setup guide](https://www.inreels.ai/connect) ·
 [Skills](https://github.com/inreels-ai/inreels-skills) ·
 [Pricing](https://www.inreels.ai/pricing) ·
+[Privacy policy](https://www.inreels.ai/privacy) ·
 [Support](https://www.inreels.ai/support)
 
 MIT.
