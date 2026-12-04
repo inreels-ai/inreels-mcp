@@ -6,6 +6,9 @@
 ask for an ad. You get back a finished MP4 — UGC video, product demo, faceless
 short, static creative or voiceover.
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=inreels&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.inreels.ai%2Fapi%2Fmcp%22%7D)
+[![inReels MCP server on Glama](https://glama.ai/mcp/servers/inreels-ai/inreels-mcp/badges/score.svg)](https://glama.ai/mcp/servers/inreels-ai/inreels-mcp)
+
 Listed on [Glama](https://glama.ai/mcp/connectors/ai.inreels/in-reels) ·
 [mcpservers.org](https://mcpservers.org/search?query=inreels) ·
 [MCP Market](https://mcpmarket.com/search?q=inreels)
