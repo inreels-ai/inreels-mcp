@@ -8,6 +8,8 @@ short, static creative or voiceover.
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=inreels&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.inreels.ai%2Fapi%2Fmcp%22%7D)
 [![inReels MCP server on Glama](https://glama.ai/mcp/servers/inreels-ai/inreels-mcp/badges/score.svg)](https://glama.ai/mcp/servers/inreels-ai/inreels-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-inreels-ai-inreels-mcp-d5358bb7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-inreels-ai-inreels-mcp-d5358bb7)
+
 
 Listed on [Glama](https://glama.ai/mcp/connectors/ai.inreels/in-reels) ·
 [mcpservers.org](https://mcpservers.org/search?query=inreels) ·
